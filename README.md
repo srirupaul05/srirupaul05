@@ -15,24 +15,98 @@ I'm a second-year B.Tech student in Computer Science (AI & ML) at IEM, Kolkata. 
 - **I speak:** English, Hindi and Bengali
 - **Goal:** build useful things, get really good at it, and be rich someday
 
-## Things I've made
+## Mochi's project shelf
 
 <img src="https://raw.githubusercontent.com/srirupaul05/moory/main/ui/mochi.png" align="right" width="120" alt="Mochi the diary cat" />
 
-A little shelf of my projects, from first experiments to hackathon builds.
+Pick a shelf and have a peek.
 
 <br clear="right" />
 
-| Project | What it is | Built with | Try it |
-|---|---|---|---|
-| [Moory](https://github.com/srirupaul05/moory) | A cosy mood diary that explains your mood, with Mochi the cat | Python, Flask, Llama 3.2 | Runs locally |
-| [Hand Theremin](https://github.com/srirupaul05/Hand-Theremin) | Play music with your hands through a webcam | JavaScript, Tone.js, MediaPipe | Code only |
-| [AEGIS-SHIELD](https://github.com/srirupaul05/AEGIS-SHIELD) | Emergency safety app, built by team Ciao Bella for the Axion hackathon | HTML, CSS, JavaScript, Leaflet | [Open](https://aegis-shield-pearl.vercel.app) |
-| [Spendly](https://github.com/srirupaul05/expense-tracker) | Mobile-friendly expense tracker with spending reports | Next.js, React | [Open](https://expense-tracker-riru1.vercel.app) |
-| [Resume Checker](https://github.com/srirupaul05/resume-checker) | Scores a resume and suggests fitting roles | Python, Flask | [Open](https://resume-checker-8y06.onrender.com) |
-| [FoodBridge](https://github.com/srirupaul05/foodbridge) | Connects surplus food with people who need it | JavaScript, Firebase | [Open](https://srirupaul05.github.io/foodbridge/) |
-| [My Space](https://github.com/srirupaul05/myspace) | Personal workspace for tasks, notes, alarms and events | HTML, CSS, JavaScript | [Open](https://srirupaul05.github.io/myspace/) |
-| [Local Circle](https://github.com/srirupaul05/Local-Circle) | Multi-page neighbourhood community site, for HTML practice | HTML | [Open](https://srirupaul05.github.io/Local-Circle/) |
+### For feelings and fun
+
+Little things with a lot of personality.
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<h3>Moory</h3>
+<sub><b>The diary that listens</b></sub>
+<p>Write about your day. It suggests your mood, explains why, and Mochi keeps you company.</p>
+<p><img src="https://img.shields.io/badge/Flask-F6DDE3?style=flat-square" alt="Flask" /> <img src="https://img.shields.io/badge/Llama%203.2-F6DDE3?style=flat-square" alt="Llama 3.2" /></p>
+<p><a href="https://github.com/srirupaul05/moory"><img src="https://img.shields.io/badge/Peek%20at%20the%20code-8B4560?style=flat-square" alt="Moory code" /></a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<h3>Hand Theremin</h3>
+<sub><b>Music out of thin air</b></sub>
+<p>Your right hand sets the pitch and each left-hand finger plays its own instrument.</p>
+<p><img src="https://img.shields.io/badge/Tone.js-F6DDE3?style=flat-square" alt="Tone.js" /> <img src="https://img.shields.io/badge/MediaPipe-F6DDE3?style=flat-square" alt="MediaPipe" /></p>
+<p><a href="https://github.com/srirupaul05/Hand-Theremin"><img src="https://img.shields.io/badge/Peek%20at%20the%20code-8B4560?style=flat-square" alt="Hand Theremin code" /></a></p>
+</td>
+</tr>
+</table>
+
+### For people and safety
+
+Ideas meant to help someone.
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<h3>AEGIS-SHIELD</h3>
+<sub><b>One trigger, many layers</b></sub>
+<p>Emergency safety app built with team Ciao Bella for the Axion hackathon.</p>
+<p><img src="https://img.shields.io/badge/JavaScript-F6DDE3?style=flat-square" alt="JavaScript" /> <img src="https://img.shields.io/badge/Leaflet-F6DDE3?style=flat-square" alt="Leaflet" /></p>
+<p><a href="https://github.com/srirupaul05/AEGIS-SHIELD"><img src="https://img.shields.io/badge/Peek%20at%20the%20code-8B4560?style=flat-square" alt="AEGIS-SHIELD code" /></a> <a href="https://aegis-shield-pearl.vercel.app"><img src="https://img.shields.io/badge/Try%20it%20live-C2577A?style=flat-square" alt="AEGIS-SHIELD live demo" /></a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<h3>FoodBridge</h3>
+<sub><b>Less waste, more meals</b></sub>
+<p>Connects surplus food with people who need it.</p>
+<p><img src="https://img.shields.io/badge/JavaScript-F6DDE3?style=flat-square" alt="JavaScript" /> <img src="https://img.shields.io/badge/Firebase-F6DDE3?style=flat-square" alt="Firebase" /></p>
+<p><a href="https://github.com/srirupaul05/foodbridge"><img src="https://img.shields.io/badge/Peek%20at%20the%20code-8B4560?style=flat-square" alt="FoodBridge code" /></a> <a href="https://srirupaul05.github.io/foodbridge/"><img src="https://img.shields.io/badge/Try%20it%20live-C2577A?style=flat-square" alt="FoodBridge live demo" /></a></p>
+</td>
+</tr>
+</table>
+
+### For everyday life
+
+Small helpers for money, work and time.
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<h3>Spendly</h3>
+<sub><b>Where did the money go?</b></sub>
+<p>A mobile-friendly expense tracker with weekly and monthly reports.</p>
+<p><img src="https://img.shields.io/badge/Next.js-F6DDE3?style=flat-square" alt="Next.js" /> <img src="https://img.shields.io/badge/React-F6DDE3?style=flat-square" alt="React" /></p>
+<p><a href="https://github.com/srirupaul05/expense-tracker"><img src="https://img.shields.io/badge/Peek%20at%20the%20code-8B4560?style=flat-square" alt="Spendly code" /></a> <a href="https://expense-tracker-riru1.vercel.app"><img src="https://img.shields.io/badge/Try%20it%20live-C2577A?style=flat-square" alt="Spendly live demo" /></a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<h3>Resume Checker</h3>
+<sub><b>A second pair of eyes</b></sub>
+<p>Scores a resume and suggests roles that fit your skills.</p>
+<p><img src="https://img.shields.io/badge/Python-F6DDE3?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Flask-F6DDE3?style=flat-square" alt="Flask" /></p>
+<p><a href="https://github.com/srirupaul05/resume-checker"><img src="https://img.shields.io/badge/Peek%20at%20the%20code-8B4560?style=flat-square" alt="Resume Checker code" /></a> <a href="https://resume-checker-8y06.onrender.com"><img src="https://img.shields.io/badge/Try%20it%20live-C2577A?style=flat-square" alt="Resume Checker live demo" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<h3>My Space</h3>
+<sub><b>Your private universe</b></sub>
+<p>Tasks, notes, alarms, events and countdowns in one place.</p>
+<p><img src="https://img.shields.io/badge/HTML-F6DDE3?style=flat-square" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-F6DDE3?style=flat-square" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-F6DDE3?style=flat-square" alt="JavaScript" /></p>
+<p><a href="https://github.com/srirupaul05/myspace"><img src="https://img.shields.io/badge/Peek%20at%20the%20code-8B4560?style=flat-square" alt="My Space code" /></a> <a href="https://srirupaul05.github.io/myspace/"><img src="https://img.shields.io/badge/Try%20it%20live-C2577A?style=flat-square" alt="My Space live demo" /></a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<h3>Local Circle</h3>
+<sub><b>Where it started</b></sub>
+<p>A multi-page neighbourhood community site made to practise HTML.</p>
+<p><img src="https://img.shields.io/badge/HTML-F6DDE3?style=flat-square" alt="HTML" /></p>
+<p><a href="https://github.com/srirupaul05/Local-Circle"><img src="https://img.shields.io/badge/Peek%20at%20the%20code-8B4560?style=flat-square" alt="Local Circle code" /></a> <a href="https://srirupaul05.github.io/Local-Circle/"><img src="https://img.shields.io/badge/Try%20it%20live-C2577A?style=flat-square" alt="Local Circle live demo" /></a></p>
+</td>
+</tr>
+</table>
 
 ## My toolbox
 
