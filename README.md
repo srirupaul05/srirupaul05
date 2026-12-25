@@ -57,7 +57,7 @@ Ideas meant to help someone.
 <sub><b>One trigger, many layers</b></sub>
 <p>Emergency safety app built with team Ciao Bella for the Axion hackathon.</p>
 <p><img src="https://img.shields.io/badge/JavaScript-F6DDE3?style=flat-square" alt="JavaScript" /> <img src="https://img.shields.io/badge/Leaflet-F6DDE3?style=flat-square" alt="Leaflet" /></p>
-<p><a href="https://github.com/srirupaul05/AEGIS-SHIELD"><img src="https://img.shields.io/badge/Peek%20at%20the%20code-8B4560?style=flat-square" alt="AEGIS-SHIELD code" /></a> <a href="https://aegis-shield-pearl.vercel.app"><img src="https://img.shields.io/badge/Try%20it%20live-C2577A?style=flat-square" alt="AEGIS-SHIELD live demo" /></a></p>
+<p><a href="https://github.com/srirupaul05/AEGIS-SHIELD"><img src="https://img.shields.io/badge/Peek%20at%20the%20code-8B4560?style=flat-square" alt="AEGIS-SHIELD code" /></a> <a href=" https://aegis-shield-gamma.vercel.app"><img src="https://img.shields.io/badge/Try%20it%20live-C2577A?style=flat-square" alt="AEGIS-SHIELD live demo" /></a></p>
 </td>
 <td width="50%" valign="top" align="center">
 <h3>FoodBridge</h3>
