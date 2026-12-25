@@ -11,9 +11,7 @@ I'm a second-year B.Tech student in Computer Science (AI & ML) at IEM, Kolkata. 
 - **Learning:** Python, DSA, machine learning and web development
 - **Curious about:** AI tools, automation and startups
 - **I speak:** English, Hindi and Bengali
-- **Goal:** build useful things, get really good at it, and be rich someday
-
-<img src="./divider.svg" width="100%" alt="" />
+- **Goal:** build things people actually use, and get really good at it
 
 ## Mochi's project shelf
 
@@ -108,8 +106,6 @@ Small helpers for money, work and time.
 </tr>
 </table>
 
-<img src="./divider.svg" width="100%" alt="" />
-
 ## My toolbox
 
 <div align="center">
@@ -126,12 +122,8 @@ Small helpers for money, work and time.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-<img src="./divider.svg" width="100%" alt="" />
-
 ## Say hello
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-8B4560?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srirup-paul-882aa3331/)
-
-<img src="./divider.svg" width="100%" alt="" />
 
 </div>
