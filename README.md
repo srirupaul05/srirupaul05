@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F6DDE3,100:8B4560&height=170&section=header&text=Hey%20there,%20I'm%20Srirup&fontSize=40&fontColor=47293A&fontAlignY=35" width="100%" alt="Hey there, I'm Srirup" />
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Caveat&size=30&duration=3500&pause=900&color=C2577A&center=true&vCenter=true&width=700&lines=CSE+(AI+%26+ML)+student+from+Kolkata;I+build+little+things+and+bigger+things;Vibe+coding+and+raw+coding" alt="What I do" /></a>
+<img src="./banner.svg" width="100%" alt="Hey there, I'm Srirup" />
 
 </div>
 
@@ -14,6 +12,8 @@ I'm a second-year B.Tech student in Computer Science (AI & ML) at IEM, Kolkata. 
 - **Curious about:** AI tools, automation and startups
 - **I speak:** English, Hindi and Bengali
 - **Goal:** build useful things, get really good at it, and be rich someday
+
+<img src="./divider.svg" width="100%" alt="" />
 
 ## Mochi's project shelf
 
@@ -108,6 +108,8 @@ Small helpers for money, work and time.
 </tr>
 </table>
 
+<img src="./divider.svg" width="100%" alt="" />
+
 ## My toolbox
 
 <div align="center">
@@ -124,10 +126,12 @@ Small helpers for money, work and time.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
+<img src="./divider.svg" width="100%" alt="" />
+
 ## Say hello
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-8B4560?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srirup-paul-882aa3331/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B4560,100:F6DDE3&height=100&section=footer" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 </div>
